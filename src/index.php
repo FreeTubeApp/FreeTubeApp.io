@@ -1,11 +1,11 @@
 <?php
 require 'includes/header.php';
 
-$currentRelease = 'Release 0.26.0 Beta';
+$currentRelease = 'Release 0.26.1 Beta';
 
-$fullTagName = 'v0.26.0-beta';
+$fullTagName = 'v0.26.1-beta';
 
-$versionNumber = '0.26.0';
+$versionNumber = '0.26.1';
 
 $baseUrl = "https://github.com/FreeTubeApp/FreeTube/releases/download/";
 
